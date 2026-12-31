@@ -1,0 +1,10 @@
+# Original live infrastructure link. Netlify normalizes trailing slashes.
+/infrastructure-advisory  /government-infrastructure-advisory/  301
+
+# Serve the existing per-page HTML first. If missing, let the client router render a known page.
+/about-us  /index.html  200
+/risk-business-advisory  /index.html  200
+/government-infrastructure-advisory  /index.html  200
+/industries  /index.html  200
+/careers  /index.html  200
+/contact-us  /index.html  200
